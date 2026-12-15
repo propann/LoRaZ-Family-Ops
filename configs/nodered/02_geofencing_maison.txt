@@ -4,7 +4,7 @@ Fonction :
 Surveille si un module sort de la zone autour de la maison (géofence 50 m).
 
 Réglages :
-- Coordonnées maison : 0.0, 0.0
+- Coordonnées maison : à renseigner dans le node Function (ne jamais les publier)
 - Rayon : 50 mètres
 - Envoie un message MQTT d’alerte sur msh/EU_868/cmd/send si sortie.
 
